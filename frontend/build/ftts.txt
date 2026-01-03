@@ -1,0 +1,38 @@
+#include<stdio.h>
+#include‹unistd.h> 
+int main (){
+int n;
+printf ("Enter number greater than 0: "); 
+scanf ("%d", &n) ;
+
+int fd1[2];
+int fd2[2];
+
+pipe (fd1) ;
+pipe (fd2) ;
+
+if (fork()){
+
+if (fork()){
+
+int result_p2 
+int result_p3;
+
+read (fd1[0], &result_p2, sizeof (result_p2)) ;
+read (fd2[0], &result_p3, sizeof (result_p3)) ;
+
+printf ("The factorial of §d is %d\n", n, result_p2*result_p3);
+}else{
+int result3=1;
+for (int i = n/2;i<=n;it+)
+result3 *=i;
+write (fd2|1], &result3, sizeof (result3)) ;
+}
+}else{
+
+int result2=1;
+for (int i = 1;i<= n/2 -1;i++)
+result2 *=i;
+
+write (fd1[1], &result2, sizeof (result2)) ;}
+return 0;}

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.25c3bb62.css",
+    "main.js": "/static/js/main.b0575e70.js",
+    "static/media/salmon.jpg": "/static/media/salmon.9a22b1ee4341836a156d.jpg",
+    "static/media/risotto.jpg": "/static/media/risotto.6e37dbf591c3b3978474.jpg",
+    "static/media/caprese.jpg": "/static/media/caprese.16d09842ec6c4ed61527.jpg",
+    "static/media/lobster.jpg": "/static/media/lobster.58b05400a85db8cd2205.jpg",
+    "index.html": "/index.html",
+    "main.25c3bb62.css.map": "/static/css/main.25c3bb62.css.map",
+    "main.b0575e70.js.map": "/static/js/main.b0575e70.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.25c3bb62.css",
+    "static/js/main.b0575e70.js"
+  ]
+}
